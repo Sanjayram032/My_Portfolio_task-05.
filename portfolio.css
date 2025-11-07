@@ -1,0 +1,261 @@
+*{
+    margin:0px;
+    z-index: 1;
+}
+@font-face {
+    font-family:'opensans' ;
+    src: url(Poppins-Light.ttf);
+}
+@font-face {
+    font-family:'robo' ;
+    src: url(RobotoMono-VariableFont_wght.ttf);
+}
+@font-face {
+    font-family:'pop' ;
+    src: url(Poppins-ExtraBold.ttf);
+}
+
+selection {
+    position:sticky;
+    top:0px;
+    display: flex;
+    background-color: #f7f4f4;
+    padding-right: 60px;
+    align-items: center;
+    height:79px;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+}
+selection h2 {
+    margin-right: auto;
+    padding: 40px;
+    font-family: 'robo';
+    font-size: 29px;
+    color: rgb(63, 63, 79);
+}
+selection a {
+    text-decoration:none;
+    color: black;
+    font-size: 15px;
+    padding: 16px;
+    font-family:'opensans';
+    font-weight:600;
+    color: rgb(69, 68, 68);
+    margin-left: 10px;
+
+}
+selection a:hover{
+    text-decoration: underline;
+    border-bottom: 2px solid  ;
+    border-bottom-color: rgb(19, 149, 230);
+    border-width: 2px;
+    transform: translateX(4px);
+
+}
+.selection a:hover::after{
+width: 100%;
+}
+.selection div button {
+    padding-left:50px;
+}
+button.theme-toggle {
+    background: none;
+    border: none;
+    font-size: 25px;
+
+}
+ .firstimg img{
+           display: inline;
+            margin-top:-300px;
+            border: 4px solid rgb(0, 191, 255);
+            margin-left:780px;
+            border-radius:100%;  
+            transition: transform 0.3s ease ;
+             
+            
+        }
+.firstimg:hover .main{ 
+    transform: translateY(10px);
+
+}
+ .box p{
+            font-family:'opensans';
+            font-size: 18px;
+            text-align: center;
+        }
+.box h2{
+            font-family:'opensans';
+            font-size:45px;
+            text-align:center;
+            color:rgb(86, 86, 124);
+            padding-top:7px;  
+        }
+.box{
+    margin:90px 90px;
+    padding:70px;
+    width: 1000px;
+    height:440px;
+    box-shadow:  2px 2px 5px rgba(0,0,0,0.3);
+    background-color: rgb(248, 246, 246);
+    
+}
+ .one button{
+             font-family:'opensans';
+            font-size: 17px;
+            height:45px;
+            width:150px;
+            color:aliceblue;
+            background-color: rgb(0, 175, 238);
+            border-radius:30px;
+            border-color:rgb(255, 255, 255) ;
+             transition: transform 0.3s ease; 
+        }
+      .one button:hover{
+            cursor:pointer;
+            background-color:rgb(2, 124, 168) ;
+            color:rgb(2, 124, 168);
+            transform: translateY(-9px);
+        }
+.myskill h2{
+    text-align: center;
+     color: rgb(45, 45, 69);
+            font-family:'pop';
+            font-size:43px;
+}
+.myskill {
+    flex-basis:20%;
+    text-align: center;
+    padding:30px;
+    
+   
+
+}
+ .myskill button{
+             font-family:'opensans';
+            font-size: 17px;
+            height:fit-content;
+            width:fit-content;
+            background-color:rgb(255, 255, 255);
+            color: rgb(0, 175, 238);
+            border-radius:7px;
+            border-color:rgb(255, 255, 255) ;
+             transition: transform 0.3s ease; 
+             box-shadow: 2px 2px 5px rgba(146, 144, 144, 0.3);
+            margin: 18px 50px;
+            padding:25px;
+          justify-content: space-between;
+
+        }
+      .myskill button:hover{
+            cursor:pointer;
+            color:#ffffff;
+            background-color: rgb(0, 175, 238);
+            transform: translateY(-9px);
+        }
+.contact {
+    text-align: center;
+    margin-bottom: 53px;
+   }
+.contact h2{
+     color: rgb(45, 45, 69);
+    font-family:'pop';
+    font-size:43px;}
+    .contact p{
+        font-family:'opensans';
+        font-size:20px;
+    }
+    .contact button:hover{
+            cursor:pointer;
+            color:#ffffff;
+            background-color: rgb(0, 175, 238);
+            transform: translateY(-9px);
+        }
+         .contact button{
+             font-family:'opensans';
+            font-size: 20px;
+            height:fit-content;
+            width:fit-content;
+            background-color:#ffffff;
+            color: rgb(0, 147, 238);
+            border-radius:40px;
+            border-color:rgb(255, 255, 255) ;
+             transition: transform 0.5s ease; 
+             box-shadow: 5px 6px 6px rgba(146, 144, 144, 0.3);
+            margin: 18px 90px;
+            padding:25px;
+          justify-content: space-around;
+        }
+.right{
+    width: 100%;
+    height:80px;
+    background-color:rgb(239, 238, 238);
+    text-align: center;
+    margin-bottom: 0px;
+    padding-top: 50px;
+    font-family: 'opensans';
+} 
+.project   {
+margin-left: 40px;
+    width:95%;
+    height:600px;
+    background-color: rgb(245, 243, 246);
+    padding-top: 80px;
+}    
+.project h2{
+    text-align: center;
+    color: rgb(45, 45, 69);
+    font-family:'pop';
+    font-size:43px;
+}
+.b1 {
+    width:350px;
+    height:300px;
+    background-color: #ffffff;
+    display: inline-block;
+    margin:20px;
+    border-radius:40px;
+    margin-top: 60px;
+
+
+}
+div .b1:hover{
+            border-color:rgb(255, 255, 255) ;
+             transition: transform 0.5s ease; 
+             box-shadow: 5px 6px 6px rgba(146, 144, 144, 0.3);
+            transform: translateY(-9px);   
+
+
+}
+.b1 h3{
+    text-align: center;
+    color: rgb(45, 45, 69);
+    font-family:'pop';
+    font-size:25px;
+} 
+.b1 p{
+    text-align: center;
+    color: rgb(45, 45, 69);
+    font-family:'opensans';
+
+}
+.b1 button{
+    font-family:'opensans';
+            font-size: 17px;
+            height:40px;
+            width:fit-content;            
+            border-radius:40px;
+            color:aliceblue;
+            background-color: rgb(0, 175, 238);
+            transition: transform 0.5s ease; 
+             box-shadow: 5px 6px 6px rgba(146, 144, 144, 0.3);
+            margin-left:47px;
+            margin-top:30px;
+                        border-color:rgb(4, 151, 204) ;
+}
+.b1 button:hover{
+    cursor:pointer;
+     background-color:rgb(4, 151, 204);
+            color:rgb(6, 148, 200);
+            border-color:rgb(4, 151, 204) ;
+            transform: translateY(-9px);
+
+} 
